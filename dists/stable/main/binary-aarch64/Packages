@@ -1,0 +1,12 @@
+Package: ngrok
+Version: 1.0
+Architecture: all
+Maintainer: Jairo <gilibertojairo@gmail.com>
+Depends: bash
+Filename: ./ngrok_1.0_all.deb
+Size: 7174808
+MD5sum: 9a8866c62b91440d5ba2446365415c8f
+SHA1: 9b96f99bc30fab6a9d7d803d63254fcfdf95a577
+SHA256: a22be0caa135337909ebbd5cc9b41b5f4a36790840db3116c5942e91f541c243
+Description: Ngrok con wrapper para termux-chroot
+
